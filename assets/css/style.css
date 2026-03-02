@@ -1,0 +1,27 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "./reset.css";
+@import "./helper.css";
+
+.container {
+    background-color: brown;
+    padding: 10px;
+    display: grid;
+    height: 600px;
+    grid-template-columns: repeat(3, 20%);
+    grid-template-rows: repeat(2, 20%);
+    gap: 10px;
+    justify-content: center;
+    align-content: center;
+}
+
+.item {
+    background-color: bisque;
+    padding: 10px;
+}
+
+.item:first-child {
+    justify-self: center;
+    align-self: center;
+}
+
